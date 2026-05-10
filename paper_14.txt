@@ -1,0 +1,11 @@
+# Section 14: Converting a Thesis to a Journal Article
+A thesis and a journal article serve different purposes and audiences:
+
+- **Thesis**: Detailed, lengthy, and written to prove to a committee that you have mastered a topic. It often includes an exhaustive literature review and extensive appendices.
+- **Journal Article**: Concise, focused, and written for an audience of busy experts. It focuses on a single, clear research question and its significant results.
+
+Steps to Convert:
+1. **Narrow the focus**: You may only be able to include one or two chapters of your thesis in a single article.
+2. **Shorten the Literature Review**: Only include the most relevant sources that directly support your specific study.
+3. **Refine the Discussion**: Focus on the broader implications of your results for the field, rather than just the immediate context of your degree.
+4. **Follow Journal Guidelines**: Articles have much stricter word counts than theses.

@@ -1,0 +1,14 @@
+# Section 6: Citations and Academic Integrity
+Citations are essential in research for two main reasons: giving credit to the original authors and allowing readers to find the sources you used. Failing to cite sources is considered plagiarism, which is a serious academic offense.
+
+Common Citation Styles:
+- **APA (American Psychological Association)**: Used in social sciences, education, and psychology.
+- **MLA (Modern Language Association)**: Used in humanities and literature.
+- **IEEE (Institute of Electrical and Electronics Engineers)**: Used in engineering and computer science (numbered style).
+- **Vancouver Style**: Commonly used in medicine (numbered style).
+
+A citation must be included whenever you:
+- Quote someone directly.
+- Paraphrase someone else's idea or theory.
+- Use data, figures, or tables from another source.
+- Reference a specific study's results.

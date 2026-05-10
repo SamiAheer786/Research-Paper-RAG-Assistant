@@ -1,0 +1,12 @@
+# Section 8: Final Submission Checklist
+Before hitting "Submit", every researcher should go through a final checklist:
+
+- **Check Formatting**: Ensure the paper follows the journal's specific "Instructions for Authors" (margins, font size, citation style).
+- **Verify References**: Make sure every in-text citation has a corresponding entry in the reference list and vice versa.
+- **Check Figure Quality**: Figures should be high-resolution and readable. Captions should be clear.
+- **Title and Keywords**: Are they optimized for search engines and descriptive of the work?
+- **Author Affiliations**: Ensure all co-authors are listed correctly with their current institutions.
+- **Funding Acknowledgments**: Many journals require you to state where the research funds came from.
+- **Conflict of Interest**: Disclose any potential financial or personal conflicts that could be perceived as biasing your work.
+
+Taking an extra day for a final "fresh eyes" review can catch small errors that might delay the review process later.

@@ -1,0 +1,15 @@
+# Section 11: Data Visualization in Research
+Effective data visualization is crucial for presenting complex information clearly. Researchers should choose the right type of chart for their data:
+
+- **Bar Charts**: Best for comparing categories.
+- **Line Graphs**: Ideal for showing trends over time.
+- **Scatter Plots**: Used to show relationships or correlations between two variables.
+- **Tables**: Should be used when precise values are more important than trends.
+
+Rules for Visualization:
+1. Always label your axes clearly with units.
+2. Provide a descriptive caption for every figure and table.
+3. Use high-resolution images to ensure readability in print and digital formats.
+4. Avoid "chart junk"—unnecessary decorations that distract from the data.
+
+Visuals should be referenced in the text (e.g., "As shown in Figure 1...") and should supplement the narrative, not repeat it entirely.

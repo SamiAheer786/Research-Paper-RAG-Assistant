@@ -1,0 +1,7 @@
+# Section 10: Quantitative vs Qualitative Research
+When embarking on a research paper, you must decide on your methodology:
+
+- **Quantitative Research**: Focuses on gathering and analyzing numerical data. It is often used to find patterns, averages, and correlations. Tools include surveys, experiments, and statistical software.
+- **Qualitative Research**: Focuses on understanding concepts, thoughts, or experiences through non-numerical data. It is often used to gain deep insights into a problem or generate new ideas for research. Tools include interviews, focus groups, and case studies.
+
+Many modern researchers use a **Mixed Methods** approach, combining both quantitative and qualitative data to provide a more comprehensive answer to their research question.

@@ -1,0 +1,98 @@
+[
+    {
+        "query": "What is the Transformer architecture?",
+        "retrieved_context": [
+            "We show that a pure transformer applied directly to sequences of image patches can perform very well on image classification tasks (ViT).",
+            "# Paper 1: Attention Is All You Need The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to b"
+        ],
+        "sources": [
+            "paper_5.txt",
+            "paper_1.txt"
+        ],
+        "answer": "Mock Answer: Based on the context from paper_5.txt, the answer to 'What is the Transformer architecture?' involves the information provided in the retrieved chunks. (Please provide a valid API key for real LLM generation)."
+    },
+    {
+        "query": "Explain BERT pre-training.",
+        "retrieved_context": [
+            "BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers.",
+            "Learning directly from raw text about images is a promising alternative which leverages a much broader source of supervision (CLIP)."
+        ],
+        "sources": [
+            "paper_2.txt",
+            "paper_4.txt"
+        ],
+        "answer": "Mock Answer: Based on the context from paper_2.txt, the answer to 'Explain BERT pre-training.' involves the information provided in the retrieved chunks. (Please provide a valid API key for real LLM generation)."
+    },
+    {
+        "query": "How many parameters does GPT-3 have?",
+        "retrieved_context": [
+            "We train GPT-3, an autoregressive language model with 175 billion parameters. GPT-3 achieves strong performance on many NLP datasets.",
+            "Retrieval-Augmented Generation (RAG) models combine the parametric memory of a pre-trained model with the non-parametric memory of a document collection."
+        ],
+        "sources": [
+            "paper_3.txt",
+            "paper_8.txt"
+        ],
+        "answer": "Mock Answer: Based on the context from paper_3.txt, the answer to 'How many parameters does GPT-3 have?' involves the information provided in the retrieved chunks. (Please provide a valid API key for real LLM generation)."
+    },
+    {
+        "query": "What is the core idea of CLIP?",
+        "retrieved_context": [
+            "Learning directly from raw text about images is a promising alternative which leverages a much broader source of supervision (CLIP).",
+            "o machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train."
+        ],
+        "sources": [
+            "paper_4.txt",
+            "paper_1.txt"
+        ],
+        "answer": "Mock Answer: Based on the context from paper_4.txt, the answer to 'What is the core idea of CLIP?' involves the information provided in the retrieved chunks. (Please provide a valid API key for real LLM generation)."
+    },
+    {
+        "query": "How does ViT process images?",
+        "retrieved_context": [
+            "We show that a pure transformer applied directly to sequences of image patches can perform very well on image classification tasks (ViT).",
+            "Learning directly from raw text about images is a promising alternative which leverages a much broader source of supervision (CLIP)."
+        ],
+        "sources": [
+            "paper_5.txt",
+            "paper_4.txt"
+        ],
+        "answer": "Mock Answer: Based on the context from paper_5.txt, the answer to 'How does ViT process images?' involves the information provided in the retrieved chunks. (Please provide a valid API key for real LLM generation)."
+    },
+    {
+        "query": "What is the diffusion process?",
+        "retrieved_context": [
+            "Diffusion models work by gradually adding Gaussian noise to data and then learning to reverse this process.",
+            "# Paper 1: Attention Is All You Need The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to b"
+        ],
+        "sources": [
+            "paper_6.txt",
+            "paper_1.txt"
+        ],
+        "answer": "Mock Answer: Based on the context from paper_6.txt, the answer to 'What is the diffusion process?' involves the information provided in the retrieved chunks. (Please provide a valid API key for real LLM generation)."
+    },
+    {
+        "query": "What does LoRA stand for?",
+        "retrieved_context": [
+            "We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices.",
+            "o machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train."
+        ],
+        "sources": [
+            "paper_7.txt",
+            "paper_1.txt"
+        ],
+        "answer": "Mock Answer: Based on the context from paper_7.txt, the answer to 'What does LoRA stand for?' involves the information provided in the retrieved chunks. (Please provide a valid API key for real LLM generation)."
+    },
+    {
+        "query": "Define RAG (Retrieval-Augmented Generation).",
+        "retrieved_context": [
+            "Retrieval-Augmented Generation (RAG) models combine the parametric memory of a pre-trained model with the non-parametric memory of a document collection.",
+            "BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers."
+        ],
+        "sources": [
+            "paper_8.txt",
+            "paper_2.txt"
+        ],
+        "answer": "Mock Answer: Based on the context from paper_8.txt, the answer to 'Define RAG (Retrieval-Augmented Generation).' involves the information provided in the retrieved chunks. (Please provide a valid API key for real LLM generation)."
+    }
+]

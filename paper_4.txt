@@ -1,0 +1,9 @@
+# Section 4: Core Components of a Research Paper (IMRaD)
+Most scientific and technical research papers follow the IMRaD format:
+
+- **Introduction**: Sets the stage, provides background information, and states the research problem and objectives.
+- **Methods**: Describes the experimental design, materials, and procedures. This section must be detailed enough for another researcher to replicate your study.
+- **Results**: Presents the data collected during the study using text, tables, and figures. It should state the facts without interpretation.
+- **Discussion**: Interprets the results, explains their significance, and relates them back to the original thesis. It also identifies limitations and suggests future research directions.
+
+Additionally, every paper includes a **Literature Review** (either in the introduction or as a separate section) to show how the work fits into the existing body of knowledge, and a **Conclusion** to summarize the final takeaways.

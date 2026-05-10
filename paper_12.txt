@@ -1,0 +1,9 @@
+# Section 12: Ethical Considerations in Research
+Academic integrity goes beyond avoiding plagiarism. Ethical research involves:
+
+- **Informed Consent**: Participants must understand the nature of the study and agree to participate without coercion.
+- **Anonymity and Confidentiality**: Protecting the identity of participants and ensuring their data is stored securely.
+- **Objectivity**: Researchers must avoid bias in data collection and interpretation. Conflicts of interest (financial or personal) must be disclosed.
+- **Reporting**: Data must be reported honestly. Fabrication (making up data) or falsification (manipulating data) are serious violations of research ethics.
+
+Most institutions require research involving human or animal subjects to be approved by an Institutional Review Board (IRB) or Ethics Committee before the study begins.

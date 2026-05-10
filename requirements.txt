@@ -1,0 +1,10 @@
+streamlit
+sentence-transformers
+scikit-learn
+faiss-cpu
+numpy
+langchain
+langchain-community
+openai
+python-dotenv
+pypdf
