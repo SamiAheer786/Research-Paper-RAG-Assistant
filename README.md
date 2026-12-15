@@ -1,51 +1,32 @@
 # Research Paper RAG Assistant
 
-This project implements a complete Retrieval-Augmented Generation (RAG) system for AI research papers.
+A retrieval-augmented assistant that answers questions about academic writing, peer review and journal submission, comparing keyword (TF-IDF) retrieval against semantic (FAISS) retrieval.
 
-## 🚀 Features
-- **Data Ingestion**: Processes and chunks text documents.
-- **Dual Retrieval**: Compare TF-IDF (keyword) and Dense (semantic) search.
-- **Semantic Search**: Powered by `Sentence-Transformers` and `FAISS`.
-- **Generation**: Integrates with LLMs via `LangChain`.
-- **Interactive UI**: Built with `Streamlit`.
-- **Evaluation**: Automatic comparison of retrieval methods on test queries.
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-semantic_search-blue) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C) ![License](https://img.shields.io/badge/license-MIT-green)
 
-## 📁 Structure
-- `data/raw/`: Contains 8 sample research papers.
-- `src/data_processor.py`: Cleans and chunks the documents.
-- `src/retriever.py`: Implements TF-IDF and Vector search logic.
-- `src/generator.py`: Handles LLM prompting and generation.
-- `src/app.py`: The main Streamlit interface.
-- `src/evaluate.py`: Evaluation script to benchmark retrieval.
+## What it does
+- Chunks the 15 source text files (800-character overlapping chunks; 28 chunks).
+- Embeds them with `sentence-transformers` (`all-MiniLM-L6-v2`) and indexes with **FAISS**; builds a **TF-IDF** index for comparison.
+- Generates answers grounded in the retrieved text, using an LLM when an API key is set and a local knowledge-base summary when it is not.
+- Streamlit chat UI with chat history and the evidence used for each answer.
 
-## 🛠️ Setup and Installation
+## Findings
+- Semantic retrieval connected reworded questions (for example "checklist" to "submission requirements") that keyword search missed.
+- Out-of-scope questions are correctly reported as not covered by the knowledge base.
+- Limitation: the corpus is small, so coverage is narrow. See `REPORT.md`.
 
-1. **Install Dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
+## Run it
+```bash
+pip install -r requirements.txt
+python src/data_processor.py
+streamlit run src/app.py
+```
+Optional: create a `.env` file with `OPENAI_API_KEY=...` to get LLM-written answers; without it the app falls back to a local knowledge-base summary.
 
-2. **Run the Data Processor**:
-   (This converts raw papers into chunked JSON data)
-   ```bash
-   python src/data_processor.py
-   ```
-
-3. **Launch the Web App**:
-   ```bash
-   streamlit run src/app.py
-   ```
-
-4. **Run Evaluation**:
-   ```bash
-   python src/evaluate.py
-   ```
-
-## 📝 Usage
-- Enter your question in the search box.
-- Select between **Dense** or **TF-IDF** retrieval in the sidebar.
-- Provide an OpenAI/Groq API key for real LLM answers (optional, uses mock by default).
-- View the retrieved evidence chunks and their sources.
-
----
-*Created as part of the RAG System Implementation Project.*
+## Structure
+```
+data/raw/       source texts
+src/            data_processor.py, retriever.py, generator.py, app.py, evaluate.py
+evaluations/    eval_results.json
+REPORT.md       project report
+```

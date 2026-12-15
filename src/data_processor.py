@@ -92,7 +92,7 @@ class DataProcessor:
         return all_chunks
 
 if __name__ == "__main__":
-    BASE_DIR = r'c:\Users\samsung\Desktop\RAG_Project'
+    BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     processor = DataProcessor(
         raw_dir=os.path.join(BASE_DIR, 'data', 'raw'),
         processed_dir=os.path.join(BASE_DIR, 'data', 'processed'),

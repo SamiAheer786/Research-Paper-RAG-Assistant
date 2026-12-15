@@ -54,7 +54,7 @@ class Retriever:
         return results
 
 if __name__ == "__main__":
-    BASE_DIR = r'c:\Users\samsung\Desktop\RAG_Project'
+    BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     retriever = Retriever(os.path.join(BASE_DIR, 'data', 'chunks', 'chunks.json'))
     
     query = "What is the Transformer architecture?"

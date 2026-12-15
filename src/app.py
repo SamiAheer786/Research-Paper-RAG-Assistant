@@ -6,7 +6,7 @@ from retriever import Retriever
 from generator import Generator
 
 # Configuration
-BASE_DIR = r'c:\Users\samsung\Desktop\RAG_Project'
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHUNKS_PATH = os.path.join(BASE_DIR, 'data', 'chunks', 'chunks.json')
 
 st.set_page_config(page_title="Academic Writing Assistant", page_icon="✍️", layout="wide")
